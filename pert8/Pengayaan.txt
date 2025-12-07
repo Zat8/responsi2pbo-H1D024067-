@@ -6,3 +6,11 @@ Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
 3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
 4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
 5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+Jawab
+
+1. Interface bertujuan menetapkan kontrak perilaku agar kelas yang menggunakannya wajib menyediakan fungsi yang telah ditentukan.
+2. Interface dapat memiliki banyak implementasi karena bersifat abstrak sehingga berbagai class bisa menerapkan perilaku yang sama dengan cara berbeda.
+3. Secara konsep, `extends` berarti mewarisi sifat dari parent sedangkan `implements` berarti memenuhi kontrak yang ditetapkan interface.
+4. Default method diperkenalkan agar interface bisa ditambah fitur baru tanpa merusak class lama yang sudah menggunakannya.
+5. Multiple interface meningkatkan fleksibilitas desain karena Java hanya mewarisi kontrak perilaku, bukan state, sehingga menghindari konflik seperti pada multiple inheritance.
